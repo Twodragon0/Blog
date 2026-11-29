@@ -51,16 +51,16 @@ same feeds itself. This repo does **not** write to it.
 
 **[Tech Blog](https://tech.2twodragon.com)**
 
-1. [2026년 11월 28일 주간 보안 다이제스트: 패치·악성코드·클라우드 (21건)](https://2twodragon.com/posts/2026/11/27/Tech_Security_Weekly_Digest_AI_Security_Malware_Zero-Day/)
-2. [2026년 11월 27일 주간 보안 다이제스트: 악성코드·북한 위협·클라우드 (24건)](https://2twodragon.com/posts/2026/11/26/Tech_Security_Weekly_Digest_Malware_Security_Data_Vulnerability/)
-3. [2026년 11월 26일 주간 보안 다이제스트: 클라우드·패치·AI 에이전트 (21건)](https://2twodragon.com/posts/2026/11/26/Tech_Security_Weekly_Digest_Update_AWS_Security_Agent/)
-4. [2026년 11월 25일 주간 보안 다이제스트: 제로데이·패치·DNS 유출 (27건)](https://2twodragon.com/posts/2026/11/24/Tech_Security_Weekly_Digest_AI_Zero-Day_Data_AWS/)
-5. [2026년 11월 24일 주간 보안 다이제스트: 제로데이·패치·AI 에이전트 (25건)](https://2twodragon.com/posts/2026/11/23/Tech_Security_Weekly_Digest_DeFi_Vulnerability_AI/)
-6. [2026년 11월 23일 주간 보안 다이제스트: 악성코드·BYOVD EDR·Cisco FMC (17건)](https://2twodragon.com/posts/2026/11/23/Tech_Security_Weekly_Digest_AI_Cloud_Data_Agent/)
-7. [2026년 11월 22일 주간 보안 다이제스트: 패치·쿠버네티스·클라우드 (16건)](https://2twodragon.com/posts/2026/11/22/Tech_Security_Weekly_Digest_AI_Kubernetes_Data_AWS/)
-8. [2026년 11월 21일 주간 보안 다이제스트: 제로데이·클라우드·패치 (30건)](https://2twodragon.com/posts/2026/11/21/Tech_Security_Weekly_Digest_Patch_AWS_Security_Malware/)
-9. [2026년 11월 19일 주간 보안 다이제스트: 클라우드·제로데이·AI 에이전트 (30건)](https://2twodragon.com/posts/2026/11/19/Tech_Security_Weekly_Digest_AWS_Security_AI/)
-10. [2026년 11월 18일 주간 보안 다이제스트: 클라우드·제로데이·패치 (30건)](https://2twodragon.com/posts/2026/11/18/Tech_Security_Weekly_Digest_AI_AWS_CVE_Patch/)
+1. [2026년 11월 29일 주간 보안 다이제스트: 클라우드·북한 위협·블록체인 (16건)](https://2twodragon.com/posts/2026/11/28/Tech_Security_Weekly_Digest_AI_Cloud_Data_Zero-Day/)
+2. [2026년 11월 28일 주간 보안 다이제스트: 패치·악성코드·클라우드 (21건)](https://2twodragon.com/posts/2026/11/27/Tech_Security_Weekly_Digest_AI_Security_Malware_Zero-Day/)
+3. [2026년 11월 27일 주간 보안 다이제스트: 악성코드·북한 위협·클라우드 (24건)](https://2twodragon.com/posts/2026/11/26/Tech_Security_Weekly_Digest_Malware_Security_Data_Vulnerability/)
+4. [2026년 11월 26일 주간 보안 다이제스트: 클라우드·패치·AI 에이전트 (21건)](https://2twodragon.com/posts/2026/11/26/Tech_Security_Weekly_Digest_Update_AWS_Security_Agent/)
+5. [2026년 11월 25일 주간 보안 다이제스트: 제로데이·패치·DNS 유출 (27건)](https://2twodragon.com/posts/2026/11/24/Tech_Security_Weekly_Digest_AI_Zero-Day_Data_AWS/)
+6. [2026년 11월 24일 주간 보안 다이제스트: 제로데이·패치·AI 에이전트 (25건)](https://2twodragon.com/posts/2026/11/23/Tech_Security_Weekly_Digest_DeFi_Vulnerability_AI/)
+7. [2026년 11월 23일 주간 보안 다이제스트: 악성코드·BYOVD EDR·Cisco FMC (17건)](https://2twodragon.com/posts/2026/11/23/Tech_Security_Weekly_Digest_AI_Cloud_Data_Agent/)
+8. [2026년 11월 22일 주간 보안 다이제스트: 패치·쿠버네티스·클라우드 (16건)](https://2twodragon.com/posts/2026/11/22/Tech_Security_Weekly_Digest_AI_Kubernetes_Data_AWS/)
+9. [2026년 11월 21일 주간 보안 다이제스트: 제로데이·클라우드·패치 (30건)](https://2twodragon.com/posts/2026/11/21/Tech_Security_Weekly_Digest_Patch_AWS_Security_Malware/)
+10. [2026년 11월 19일 주간 보안 다이제스트: 클라우드·제로데이·AI 에이전트 (30건)](https://2twodragon.com/posts/2026/11/19/Tech_Security_Weekly_Digest_AWS_Security_AI/)
 
 **[Tistory](https://twodragon.tistory.com)**
 
@@ -79,5 +79,5 @@ same feeds itself. This repo does **not** write to it.
 ---
 
 <p align="center">
-  <i>Last updated: 2026-11-28 05:18:46 KST</i>
+  <i>Last updated: 2026-11-29 04:20:39 KST</i>
 </p>
