@@ -79,5 +79,5 @@ same feeds itself. This repo does **not** write to it.
 ---
 
 <p align="center">
-  <i>Last updated: 2026-11-30 04:52:57 KST</i>
+  <i>Last updated: 2026-12-01 12:44:49 KST</i>
 </p>
