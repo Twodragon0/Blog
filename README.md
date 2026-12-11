@@ -51,33 +51,33 @@ same feeds itself. This repo does **not** write to it.
 
 **[Tech Blog](https://tech.2twodragon.com)**
 
-1. [2026년 12월 10일 주간 보안 다이제스트: 제로데이·악성코드·AI 에이전트 (30건)](https://2twodragon.com/posts/2026/12/09/Tech_Security_Weekly_Digest_AI_Malware_AWS/)
-2. [2026년 12월 09일 주간 보안 다이제스트: 클라우드·제로데이·AI 에이전트 (27건)](https://2twodragon.com/posts/2026/12/08/Tech_Security_Weekly_Digest_AI_CVE_Rust_Go/)
-3. [2026년 12월 08일 주간 보안 다이제스트: 제로데이·AI 에이전트·클라우드 (26건)](https://2twodragon.com/posts/2026/12/08/Tech_Security_Weekly_Digest_AI_Data/)
-4. [2026년 12월 07일 주간 보안 다이제스트: AI 에이전트·클라우드·BYOVD EDR (19건)](https://2twodragon.com/posts/2026/12/06/Tech_Security_Weekly_Digest_Data_AI_Go_Security/)
-5. [2026년 12월 06일 주간 보안 다이제스트: 클라우드·제로데이·패치 (21건)](https://2twodragon.com/posts/2026/12/05/Tech_Security_Weekly_Digest_Rust_Go_AI_Security/)
-6. [2026년 12월 05일 주간 보안 다이제스트: 제로데이·클라우드·패치 (30건)](https://2twodragon.com/posts/2026/12/05/Tech_Security_Weekly_Digest_Apple_AWS_Azure_API/)
-7. [2026년 12월 04일 주간 보안 다이제스트: 제로데이·AI 에이전트·블록체인 (29건)](https://2twodragon.com/posts/2026/12/04/Tech_Security_Weekly_Digest_AI_Threat_Malware/)
-8. [2026년 12월 03일 주간 보안 다이제스트: 클라우드·패치·제로데이 (30건)](https://2twodragon.com/posts/2026/12/02/Tech_Security_Weekly_Digest_AWS_Go_Patch_Data/)
-9. [2026년 12월 02일 주간 보안 다이제스트: AI 에이전트·패치·악성코드 (30건)](https://2twodragon.com/posts/2026/12/01/Tech_Security_Weekly_Digest_Update_AI_Docker_Agent/)
-10. [2026년 11월 30일 주간 보안 다이제스트: AI 에이전트·보안 위협·블록체인 (15건)](https://2twodragon.com/posts/2026/11/29/Tech_Security_Weekly_Digest_API_Data_AI_Cloud/)
+1. [2026년 12월 11일 주간 보안 다이제스트: 제로데이·악성코드·BYOVD EDR (30건)](https://2twodragon.com/posts/2026/12/10/Tech_Security_Weekly_Digest_ML_Threat_Patch_AWS/)
+2. [2026년 12월 10일 주간 보안 다이제스트: 제로데이·악성코드·AI 에이전트 (30건)](https://2twodragon.com/posts/2026/12/09/Tech_Security_Weekly_Digest_AI_Malware_AWS/)
+3. [2026년 12월 09일 주간 보안 다이제스트: 클라우드·제로데이·AI 에이전트 (27건)](https://2twodragon.com/posts/2026/12/08/Tech_Security_Weekly_Digest_AI_CVE_Rust_Go/)
+4. [2026년 12월 08일 주간 보안 다이제스트: 제로데이·AI 에이전트·클라우드 (26건)](https://2twodragon.com/posts/2026/12/08/Tech_Security_Weekly_Digest_AI_Data/)
+5. [2026년 12월 07일 주간 보안 다이제스트: AI 에이전트·클라우드·BYOVD EDR (19건)](https://2twodragon.com/posts/2026/12/06/Tech_Security_Weekly_Digest_Data_AI_Go_Security/)
+6. [2026년 12월 06일 주간 보안 다이제스트: 클라우드·제로데이·패치 (21건)](https://2twodragon.com/posts/2026/12/05/Tech_Security_Weekly_Digest_Rust_Go_AI_Security/)
+7. [2026년 12월 05일 주간 보안 다이제스트: 제로데이·클라우드·패치 (30건)](https://2twodragon.com/posts/2026/12/05/Tech_Security_Weekly_Digest_Apple_AWS_Azure_API/)
+8. [2026년 12월 04일 주간 보안 다이제스트: 제로데이·AI 에이전트·블록체인 (29건)](https://2twodragon.com/posts/2026/12/04/Tech_Security_Weekly_Digest_AI_Threat_Malware/)
+9. [2026년 12월 03일 주간 보안 다이제스트: 클라우드·패치·제로데이 (30건)](https://2twodragon.com/posts/2026/12/02/Tech_Security_Weekly_Digest_AWS_Go_Patch_Data/)
+10. [2026년 12월 02일 주간 보안 다이제스트: AI 에이전트·패치·악성코드 (30건)](https://2twodragon.com/posts/2026/12/01/Tech_Security_Weekly_Digest_Update_AI_Docker_Agent/)
 
 **[Tistory](https://twodragon.tistory.com)**
 
-1. [클라우드 시큐리티 9기 6주차: 컨테이너·Kubernetes 기초부터 런타임 보안까지, minikube로 Pod 띄우고 지키기](https://twodragon.tistory.com/717)
-2. [클라우드 시큐리티 9기 5주차: AWS Control Tower와 SCP로 여러 계정의 감사 로그 지키기](https://twodragon.tistory.com/716)
-3. [클라우드 시큐리티 9기 4주차: 자산 목록에서 ISMS-P 증적까지, 점검 결과를 개선 과제로 닫기](https://twodragon.tistory.com/715)
-4. [클라우드 시큐리티 9기 3주차: AWS 보안 점검과 FinOps를 한 장의 운영표로 연결하기](https://twodragon.tistory.com/714)
-5. [클라우드 시큐리티 9기 2주차: AWS 네트워크·보안 아키텍처와 FinOps, 데이터센터·CPU·GPU까지](https://twodragon.tistory.com/713)
-6. [클라우드 시큐리티 9기 1주차 : 온프레미스 vs 클라우드 네트워크 아키텍처 비교부터 제로 트러스트 &amp; DevSecOps 핵심 정리](https://twodragon.tistory.com/712)
-7. [클라우드 시큐리티 9기 OT: AI 시대의 DevSecOps, GPU 인프라, 그리고 대체 불가능한 보안 거버넌스](https://twodragon.tistory.com/711)
-8. [클라우드 보안 과정 8기 9주차: DevSecOps 통합 및 AI 기반 보안 자동화](https://twodragon.tistory.com/710)
-9. [클라우드 보안 과정 8기 8주차: CI/CD와 Kubernetes 보안 실전 가이드 - DevSecOps 파이프라인부터 클러스터 보안까지](https://twodragon.tistory.com/709)
-10. [클라우드 보안 과정 8기 7주차: Docker &amp; Kubernetes 보안 실전 가이드 - 컨테이너 보안부터 클러스터 보안까지](https://twodragon.tistory.com/708)
+1. [클라우드 시큐리티 9기 7주차: CI/CD와 공급망 보안 기초부터, 내 노트북에서 빌드·검사·digest 배포·서명 검증까지](https://twodragon.tistory.com/718)
+2. [클라우드 시큐리티 9기 6주차: 컨테이너·Kubernetes 기초부터 런타임 보안까지, minikube로 Pod 띄우고 지키기](https://twodragon.tistory.com/717)
+3. [클라우드 시큐리티 9기 5주차: AWS Control Tower와 SCP로 여러 계정의 감사 로그 지키기](https://twodragon.tistory.com/716)
+4. [클라우드 시큐리티 9기 4주차: 자산 목록에서 ISMS-P 증적까지, 점검 결과를 개선 과제로 닫기](https://twodragon.tistory.com/715)
+5. [클라우드 시큐리티 9기 3주차: AWS 보안 점검과 FinOps를 한 장의 운영표로 연결하기](https://twodragon.tistory.com/714)
+6. [클라우드 시큐리티 9기 2주차: AWS 네트워크·보안 아키텍처와 FinOps, 데이터센터·CPU·GPU까지](https://twodragon.tistory.com/713)
+7. [클라우드 시큐리티 9기 1주차 : 온프레미스 vs 클라우드 네트워크 아키텍처 비교부터 제로 트러스트 &amp; DevSecOps 핵심 정리](https://twodragon.tistory.com/712)
+8. [클라우드 시큐리티 9기 OT: AI 시대의 DevSecOps, GPU 인프라, 그리고 대체 불가능한 보안 거버넌스](https://twodragon.tistory.com/711)
+9. [클라우드 보안 과정 8기 9주차: DevSecOps 통합 및 AI 기반 보안 자동화](https://twodragon.tistory.com/710)
+10. [클라우드 보안 과정 8기 8주차: CI/CD와 Kubernetes 보안 실전 가이드 - DevSecOps 파이프라인부터 클러스터 보안까지](https://twodragon.tistory.com/709)
 
 
 ---
 
 <p align="center">
-  <i>Last updated: 2026-12-10 11:52:28 KST</i>
+  <i>Last updated: 2026-12-11 12:36:10 KST</i>
 </p>
