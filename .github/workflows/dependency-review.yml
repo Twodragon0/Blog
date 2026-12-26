@@ -20,8 +20,7 @@ jobs:
         with:
           # 실패할 심각도 레벨
           fail-on-severity: moderate
-          # 알려진 취약점이 있는 의존성 추가 시 실패
-          deny-licenses: GPL-2.0, GPL-3.0
-          # 허용할 라이선스
+          # 허용할 라이선스. 목록에 없는 GPL 등은 자동으로 거부된다.
+          # deny-licenses와 함께 쓰면 액션이 설정 오류로 실패하므로 하나만 둔다.
           allow-licenses: MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC
 
