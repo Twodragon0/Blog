@@ -51,33 +51,33 @@ same feeds itself. This repo does **not** write to it.
 
 **[Tech Blog](https://tech.2twodragon.com)**
 
-1. [2026년 12월 24일 주간 보안 다이제스트: 제로데이·클라우드·패치 (24건)](https://2twodragon.com/posts/2026/12/24/Tech_Security_Weekly_Digest_Zero-Day_Patch_AI_AWS/)
-2. [2026년 12월 23일 주간 보안 다이제스트: 제로데이·패치·AI 에이전트 (26건)](https://2twodragon.com/posts/2026/12/23/Tech_Security_Weekly_Digest_AI_Vulnerability_ML_AWS/)
-3. [2026년 12월 22일 주간 보안 다이제스트: AI 에이전트·악성코드·클라우드 (24건)](https://2twodragon.com/posts/2026/12/21/Tech_Security_Weekly_Digest_AI_Agent_Malware_Blockchain/)
-4. [2026년 12월 21일 주간 보안 다이제스트: 클라우드·패치·AI 에이전트 (14건)](https://2twodragon.com/posts/2026/12/21/Tech_Security_Weekly_Digest_AI_AWS_CVE_Bitcoin/)
-5. [2026년 12월 20일 주간 보안 다이제스트: 클라우드·보안 위협·블록체인 (16건)](https://2twodragon.com/posts/2026/12/20/Tech_Security_Weekly_Digest_Go_Apple_AWS_Threat/)
-6. [2026년 12월 19일 주간 보안 다이제스트: AI 에이전트·클라우드·클라우드 보안 (30건)](https://2twodragon.com/posts/2026/12/19/Tech_Security_Weekly_Digest_AI_AWS_Agent_Rust/)
-7. [2026년 12월 16일 주간 보안 다이제스트: DNS 유출·패치·클라우드 (30건)](https://2twodragon.com/posts/2026/12/15/Tech_Security_Weekly_Digest_AI_Bitcoin_Cloud_Apple/)
-8. [2026년 12월 15일 주간 보안 다이제스트: AI 에이전트·쿠버네티스·클라우드 (30건)](https://2twodragon.com/posts/2026/12/15/Tech_Security_Weekly_Digest_AI_Ransomware/)
-9. [2026년 12월 14일 주간 보안 다이제스트: 쿠버네티스·클라우드·DNS 유출 (14건)](https://2twodragon.com/posts/2026/12/13/Tech_Security_Weekly_Digest_AI_Cloud/)
-10. [2026년 12월 13일 주간 보안 다이제스트: 패치·AI 에이전트·클라우드 (18건)](https://2twodragon.com/posts/2026/12/12/Tech_Security_Weekly_Digest_AI_Patch_Data/)
+1. [2026년 12월 25일 주간 보안 다이제스트: 제로데이·클라우드·패치 (17건)](https://2twodragon.com/posts/2026/12/25/Tech_Security_Weekly_Digest_Patch_AWS_Security_AI/)
+2. [2026년 12월 24일 주간 보안 다이제스트: 제로데이·클라우드·패치 (24건)](https://2twodragon.com/posts/2026/12/24/Tech_Security_Weekly_Digest_Zero-Day_Patch_AI_AWS/)
+3. [2026년 12월 23일 주간 보안 다이제스트: 제로데이·패치·AI 에이전트 (26건)](https://2twodragon.com/posts/2026/12/23/Tech_Security_Weekly_Digest_AI_Vulnerability_ML_AWS/)
+4. [2026년 12월 22일 주간 보안 다이제스트: AI 에이전트·악성코드·클라우드 (24건)](https://2twodragon.com/posts/2026/12/21/Tech_Security_Weekly_Digest_AI_Agent_Malware_Blockchain/)
+5. [2026년 12월 21일 주간 보안 다이제스트: 클라우드·패치·AI 에이전트 (14건)](https://2twodragon.com/posts/2026/12/21/Tech_Security_Weekly_Digest_AI_AWS_CVE_Bitcoin/)
+6. [2026년 12월 20일 주간 보안 다이제스트: 클라우드·보안 위협·블록체인 (16건)](https://2twodragon.com/posts/2026/12/20/Tech_Security_Weekly_Digest_Go_Apple_AWS_Threat/)
+7. [2026년 12월 19일 주간 보안 다이제스트: AI 에이전트·클라우드·클라우드 보안 (30건)](https://2twodragon.com/posts/2026/12/19/Tech_Security_Weekly_Digest_AI_AWS_Agent_Rust/)
+8. [2026년 12월 16일 주간 보안 다이제스트: DNS 유출·패치·클라우드 (30건)](https://2twodragon.com/posts/2026/12/15/Tech_Security_Weekly_Digest_AI_Bitcoin_Cloud_Apple/)
+9. [2026년 12월 15일 주간 보안 다이제스트: AI 에이전트·쿠버네티스·클라우드 (30건)](https://2twodragon.com/posts/2026/12/15/Tech_Security_Weekly_Digest_AI_Ransomware/)
+10. [2026년 12월 14일 주간 보안 다이제스트: 쿠버네티스·클라우드·DNS 유출 (14건)](https://2twodragon.com/posts/2026/12/13/Tech_Security_Weekly_Digest_AI_Cloud/)
 
 **[Tistory](https://twodragon.tistory.com)**
 
-1. [클라우드 시큐리티 9기 8주차: DevSecOps와 AI 에이전트 보안, 경보 속 ‘승인된 점검’을 믿어도 될까?](https://twodragon.tistory.com/719)
-2. [클라우드 시큐리티 9기 7주차: CI/CD와 공급망 보안 기초부터, 내 노트북에서 빌드·검사·digest 배포·서명 검증까지](https://twodragon.tistory.com/718)
-3. [클라우드 시큐리티 9기 6주차: 컨테이너·Kubernetes 기초부터 런타임 보안까지, minikube로 Pod 띄우고 지키기](https://twodragon.tistory.com/717)
-4. [클라우드 시큐리티 9기 5주차: AWS Control Tower와 SCP로 여러 계정의 감사 로그 지키기](https://twodragon.tistory.com/716)
-5. [클라우드 시큐리티 9기 4주차: 자산 목록에서 ISMS-P 증적까지, 점검 결과를 개선 과제로 닫기](https://twodragon.tistory.com/715)
-6. [클라우드 시큐리티 9기 3주차: AWS 보안 점검과 FinOps를 한 장의 운영표로 연결하기](https://twodragon.tistory.com/714)
-7. [클라우드 시큐리티 9기 2주차: AWS 네트워크·보안 아키텍처와 FinOps, 데이터센터·CPU·GPU까지](https://twodragon.tistory.com/713)
-8. [클라우드 시큐리티 9기 1주차 : 온프레미스 vs 클라우드 네트워크 아키텍처 비교부터 제로 트러스트 &amp; DevSecOps 핵심 정리](https://twodragon.tistory.com/712)
-9. [클라우드 시큐리티 9기 OT: AI 시대의 DevSecOps, GPU 인프라, 그리고 대체 불가능한 보안 거버넌스](https://twodragon.tistory.com/711)
-10. [클라우드 보안 과정 8기 9주차: DevSecOps 통합 및 AI 기반 보안 자동화](https://twodragon.tistory.com/710)
+1. [클라우드 시큐리티 9기 9주차 최종 강의 · 주문 1건으로 돌아보는 클라우드 보안과 DevSecOps](https://twodragon.tistory.com/720)
+2. [클라우드 시큐리티 9기 8주차: DevSecOps와 AI 에이전트 보안, 경보 속 ‘승인된 점검’을 믿어도 될까?](https://twodragon.tistory.com/719)
+3. [클라우드 시큐리티 9기 7주차: CI/CD와 공급망 보안 기초부터, 내 노트북에서 빌드·검사·digest 배포·서명 검증까지](https://twodragon.tistory.com/718)
+4. [클라우드 시큐리티 9기 6주차: 컨테이너·Kubernetes 기초부터 런타임 보안까지, minikube로 Pod 띄우고 지키기](https://twodragon.tistory.com/717)
+5. [클라우드 시큐리티 9기 5주차: AWS Control Tower와 SCP로 여러 계정의 감사 로그 지키기](https://twodragon.tistory.com/716)
+6. [클라우드 시큐리티 9기 4주차: 자산 목록에서 ISMS-P 증적까지, 점검 결과를 개선 과제로 닫기](https://twodragon.tistory.com/715)
+7. [클라우드 시큐리티 9기 3주차: AWS 보안 점검과 FinOps를 한 장의 운영표로 연결하기](https://twodragon.tistory.com/714)
+8. [클라우드 시큐리티 9기 2주차: AWS 네트워크·보안 아키텍처와 FinOps, 데이터센터·CPU·GPU까지](https://twodragon.tistory.com/713)
+9. [클라우드 시큐리티 9기 1주차 : 온프레미스 vs 클라우드 네트워크 아키텍처 비교부터 제로 트러스트 &amp; DevSecOps 핵심 정리](https://twodragon.tistory.com/712)
+10. [클라우드 시큐리티 9기 OT: AI 시대의 DevSecOps, GPU 인프라, 그리고 대체 불가능한 보안 거버넌스](https://twodragon.tistory.com/711)
 
 
 ---
 
 <p align="center">
-  <i>Last updated: 2026-12-25 03:42:31 KST</i>
+  <i>Last updated: 2026-12-26 03:40:10 KST</i>
 </p>
